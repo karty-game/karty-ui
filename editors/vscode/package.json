@@ -62,7 +62,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "vscode-textmate": "9.3.2",
+    "vscode-textmate": "9.4.0",
     "vscode-oniguruma": "2.0.1"
   },
   "main": "./src/extension.js",
